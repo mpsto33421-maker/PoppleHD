@@ -1,8 +1,8 @@
 # 일렉트로닉 퍼플 HD 리마스터 (PoppleHD)
 
-<p align="center"><img src="images/promo-top.png" alt="1998 원작과 HD 리마스터 그래픽 비교" width="720"></p>
+<p align="center"><img src="images/promo-top.png" alt="1997 원작과 HD 리마스터 그래픽 비교" width="720"></p>
 
-1998년 DOS 게임 "일렉트로닉 퍼플"을 Windows 10/11에서 즐길 수 있게 만든 비공식 팬 리마스터입니다.
+1997년 DOS 게임 "일렉트로닉 퍼플"을 Windows 10/11에서 즐길 수 있게 만든 비공식 팬 리마스터입니다.
 
 - HD 그래픽과 원본 도트 그래픽 전환 (R 키)
 - 16:9 와이드와 4:3 화면 전환 (V 키)
