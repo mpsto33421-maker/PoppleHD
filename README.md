@@ -20,8 +20,8 @@
 
 필요 환경: Windows 10/11 64비트, .NET Framework 4.x (Windows 기본 포함)
 
-## 원작과 HD 비교, 주요 기능
+## 게임 화면과 주요 기능
 
-<p align="center"><img src="images/promo-more.png" alt="스테이지별 원작·HD 비교와 주요 기능 소개" width="720"></p>
+<p align="center"><img src="images/promo-more.png" alt="게임 화면과 주요 기능 소개" width="720"></p>
 
 [홍보 이미지 전체 보기](images/promo-full.png)
